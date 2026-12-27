@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0342-power-of-four](https://github.com/Atulkumar9451/leetcode-problems/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/Atulkumar9451/leetcode-problems/tree/master/0509-fibonacci-number) |
 | [0523-continuous-subarray-sum](https://github.com/Atulkumar9451/leetcode-problems/tree/master/0523-continuous-subarray-sum) |
+| [1903-largest-odd-number-in-string](https://github.com/Atulkumar9451/leetcode-problems/tree/master/1903-largest-odd-number-in-string) |
 ## Binary Search
 |  |
 | ------- |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0796-rotate-string](https://github.com/Atulkumar9451/leetcode-problems/tree/master/0796-rotate-string) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Atulkumar9451/leetcode-problems/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1408-string-matching-in-an-array](https://github.com/Atulkumar9451/leetcode-problems/tree/master/1408-string-matching-in-an-array) |
+| [1903-largest-odd-number-in-string](https://github.com/Atulkumar9451/leetcode-problems/tree/master/1903-largest-odd-number-in-string) |
 | [2710-remove-trailing-zeros-from-a-string](https://github.com/Atulkumar9451/leetcode-problems/tree/master/2710-remove-trailing-zeros-from-a-string) |
 | [3174-clear-digits](https://github.com/Atulkumar9451/leetcode-problems/tree/master/3174-clear-digits) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Atulkumar9451/leetcode-problems/tree/master/3863-minimum-operations-to-sort-a-string) |
@@ -218,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Atulkumar9451/leetcode-problems/tree/master/0011-container-with-most-water) |
+| [1903-largest-odd-number-in-string](https://github.com/Atulkumar9451/leetcode-problems/tree/master/1903-largest-odd-number-in-string) |
 ## Sliding Window
 |  |
 | ------- |
