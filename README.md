@@ -136,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0746-min-cost-climbing-stairs](https://github.com/Atulkumar9451/leetcode-problems/tree/master/0746-min-cost-climbing-stairs) |
 | [1004-max-consecutive-ones-iii](https://github.com/Atulkumar9451/leetcode-problems/tree/master/1004-max-consecutive-ones-iii) |
 | [1408-string-matching-in-an-array](https://github.com/Atulkumar9451/leetcode-problems/tree/master/1408-string-matching-in-an-array) |
+| [1450-number-of-students-doing-homework-at-a-given-time](https://github.com/Atulkumar9451/leetcode-problems/tree/master/1450-number-of-students-doing-homework-at-a-given-time) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/Atulkumar9451/leetcode-problems/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Atulkumar9451/leetcode-problems/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Atulkumar9451/leetcode-problems/tree/master/2089-find-target-indices-after-sorting-array) |
