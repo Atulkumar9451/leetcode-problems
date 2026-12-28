@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2264-largest-3-same-digit-number-in-string](https://github.com/Atulkumar9451/leetcode-problems/tree/master/2264-largest-3-same-digit-number-in-string) |
 | [2278-percentage-of-letter-in-string](https://github.com/Atulkumar9451/leetcode-problems/tree/master/2278-percentage-of-letter-in-string) |
 | [2710-remove-trailing-zeros-from-a-string](https://github.com/Atulkumar9451/leetcode-problems/tree/master/2710-remove-trailing-zeros-from-a-string) |
+| [3168-minimum-number-of-chairs-in-a-waiting-room](https://github.com/Atulkumar9451/leetcode-problems/tree/master/3168-minimum-number-of-chairs-in-a-waiting-room) |
 | [3174-clear-digits](https://github.com/Atulkumar9451/leetcode-problems/tree/master/3174-clear-digits) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Atulkumar9451/leetcode-problems/tree/master/3863-minimum-operations-to-sort-a-string) |
 ## Dynamic Programming
@@ -276,6 +277,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2553-separate-the-digits-in-an-array](https://github.com/Atulkumar9451/leetcode-problems/tree/master/2553-separate-the-digits-in-an-array) |
+| [3168-minimum-number-of-chairs-in-a-waiting-room](https://github.com/Atulkumar9451/leetcode-problems/tree/master/3168-minimum-number-of-chairs-in-a-waiting-room) |
 | [3174-clear-digits](https://github.com/Atulkumar9451/leetcode-problems/tree/master/3174-clear-digits) |
 ## Tree
 |  |
