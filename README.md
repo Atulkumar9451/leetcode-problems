@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0796-rotate-string](https://github.com/Atulkumar9451/leetcode-problems/tree/master/0796-rotate-string) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Atulkumar9451/leetcode-problems/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1408-string-matching-in-an-array](https://github.com/Atulkumar9451/leetcode-problems/tree/master/1408-string-matching-in-an-array) |
+| [1446-consecutive-characters](https://github.com/Atulkumar9451/leetcode-problems/tree/master/1446-consecutive-characters) |
 | [1859-sorting-the-sentence](https://github.com/Atulkumar9451/leetcode-problems/tree/master/1859-sorting-the-sentence) |
 | [1903-largest-odd-number-in-string](https://github.com/Atulkumar9451/leetcode-problems/tree/master/1903-largest-odd-number-in-string) |
 | [2042-check-if-numbers-are-ascending-in-a-sentence](https://github.com/Atulkumar9451/leetcode-problems/tree/master/2042-check-if-numbers-are-ascending-in-a-sentence) |
