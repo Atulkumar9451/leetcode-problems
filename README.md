@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/Atulkumar9451/leetcode-problems/tree/master/0509-fibonacci-number) |
 | [0523-continuous-subarray-sum](https://github.com/Atulkumar9451/leetcode-problems/tree/master/0523-continuous-subarray-sum) |
 | [1903-largest-odd-number-in-string](https://github.com/Atulkumar9451/leetcode-problems/tree/master/1903-largest-odd-number-in-string) |
+| [2544-alternating-digit-sum](https://github.com/Atulkumar9451/leetcode-problems/tree/master/2544-alternating-digit-sum) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/Atulkumar9451/leetcode-problems/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 ## Binary Search
 |  |
