@@ -142,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2089-find-target-indices-after-sorting-array](https://github.com/Atulkumar9451/leetcode-problems/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2553-separate-the-digits-in-an-array](https://github.com/Atulkumar9451/leetcode-problems/tree/master/2553-separate-the-digits-in-an-array) |
 | [2784-check-if-array-is-good](https://github.com/Atulkumar9451/leetcode-problems/tree/master/2784-check-if-array-is-good) |
+| [3880-minimum-absolute-difference-between-two-values](https://github.com/Atulkumar9451/leetcode-problems/tree/master/3880-minimum-absolute-difference-between-two-values) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -328,4 +329,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0075-sort-colors](https://github.com/Atulkumar9451/leetcode-problems/tree/master/0075-sort-colors) |
 | [1859-sorting-the-sentence](https://github.com/Atulkumar9451/leetcode-problems/tree/master/1859-sorting-the-sentence) |
+## Enumeration
+|  |
+| ------- |
+| [3880-minimum-absolute-difference-between-two-values](https://github.com/Atulkumar9451/leetcode-problems/tree/master/3880-minimum-absolute-difference-between-two-values) |
 <!---LeetCode Topics End-->
