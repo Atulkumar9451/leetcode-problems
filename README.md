@@ -143,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2089-find-target-indices-after-sorting-array](https://github.com/Atulkumar9451/leetcode-problems/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2553-separate-the-digits-in-an-array](https://github.com/Atulkumar9451/leetcode-problems/tree/master/2553-separate-the-digits-in-an-array) |
 | [2784-check-if-array-is-good](https://github.com/Atulkumar9451/leetcode-problems/tree/master/2784-check-if-array-is-good) |
+| [3701-compute-alternating-sum](https://github.com/Atulkumar9451/leetcode-problems/tree/master/3701-compute-alternating-sum) |
 | [3880-minimum-absolute-difference-between-two-values](https://github.com/Atulkumar9451/leetcode-problems/tree/master/3880-minimum-absolute-difference-between-two-values) |
 ## Bit Manipulation
 |  |
@@ -283,6 +284,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2553-separate-the-digits-in-an-array](https://github.com/Atulkumar9451/leetcode-problems/tree/master/2553-separate-the-digits-in-an-array) |
 | [3168-minimum-number-of-chairs-in-a-waiting-room](https://github.com/Atulkumar9451/leetcode-problems/tree/master/3168-minimum-number-of-chairs-in-a-waiting-room) |
 | [3174-clear-digits](https://github.com/Atulkumar9451/leetcode-problems/tree/master/3174-clear-digits) |
+| [3701-compute-alternating-sum](https://github.com/Atulkumar9451/leetcode-problems/tree/master/3701-compute-alternating-sum) |
 ## Tree
 |  |
 | ------- |
