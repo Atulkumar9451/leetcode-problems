@@ -81,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2710-remove-trailing-zeros-from-a-string](https://github.com/Atulkumar9451/leetcode-problems/tree/master/2710-remove-trailing-zeros-from-a-string) |
 | [3168-minimum-number-of-chairs-in-a-waiting-room](https://github.com/Atulkumar9451/leetcode-problems/tree/master/3168-minimum-number-of-chairs-in-a-waiting-room) |
 | [3174-clear-digits](https://github.com/Atulkumar9451/leetcode-problems/tree/master/3174-clear-digits) |
+| [3798-largest-even-number](https://github.com/Atulkumar9451/leetcode-problems/tree/master/3798-largest-even-number) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Atulkumar9451/leetcode-problems/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Atulkumar9451/leetcode-problems/tree/master/3884-first-matching-character-from-both-ends) |
 ## Dynamic Programming
