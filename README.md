@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1903-largest-odd-number-in-string](https://github.com/Atulkumar9451/leetcode-problems/tree/master/1903-largest-odd-number-in-string) |
 | [2544-alternating-digit-sum](https://github.com/Atulkumar9451/leetcode-problems/tree/master/2544-alternating-digit-sum) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/Atulkumar9451/leetcode-problems/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
+| [3870-count-commas-in-range](https://github.com/Atulkumar9451/leetcode-problems/tree/master/3870-count-commas-in-range) |
 ## Binary Search
 |  |
 | ------- |
