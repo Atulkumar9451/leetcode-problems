@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2544-alternating-digit-sum](https://github.com/Atulkumar9451/leetcode-problems/tree/master/2544-alternating-digit-sum) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/Atulkumar9451/leetcode-problems/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3870-count-commas-in-range](https://github.com/Atulkumar9451/leetcode-problems/tree/master/3870-count-commas-in-range) |
+| [3894-traffic-signal-color](https://github.com/Atulkumar9451/leetcode-problems/tree/master/3894-traffic-signal-color) |
 ## Binary Search
 |  |
 | ------- |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3798-largest-even-number](https://github.com/Atulkumar9451/leetcode-problems/tree/master/3798-largest-even-number) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Atulkumar9451/leetcode-problems/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Atulkumar9451/leetcode-problems/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/Atulkumar9451/leetcode-problems/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -290,6 +292,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3168-minimum-number-of-chairs-in-a-waiting-room](https://github.com/Atulkumar9451/leetcode-problems/tree/master/3168-minimum-number-of-chairs-in-a-waiting-room) |
 | [3174-clear-digits](https://github.com/Atulkumar9451/leetcode-problems/tree/master/3174-clear-digits) |
 | [3701-compute-alternating-sum](https://github.com/Atulkumar9451/leetcode-problems/tree/master/3701-compute-alternating-sum) |
+| [3894-traffic-signal-color](https://github.com/Atulkumar9451/leetcode-problems/tree/master/3894-traffic-signal-color) |
 ## Tree
 |  |
 | ------- |
