@@ -152,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2784-check-if-array-is-good](https://github.com/Atulkumar9451/leetcode-problems/tree/master/2784-check-if-array-is-good) |
 | [3701-compute-alternating-sum](https://github.com/Atulkumar9451/leetcode-problems/tree/master/3701-compute-alternating-sum) |
 | [3880-minimum-absolute-difference-between-two-values](https://github.com/Atulkumar9451/leetcode-problems/tree/master/3880-minimum-absolute-difference-between-two-values) |
+| [3898-find-the-degree-of-each-vertex](https://github.com/Atulkumar9451/leetcode-problems/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -344,4 +345,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3880-minimum-absolute-difference-between-two-values](https://github.com/Atulkumar9451/leetcode-problems/tree/master/3880-minimum-absolute-difference-between-two-values) |
+## Graph Theory
+|  |
+| ------- |
+| [3898-find-the-degree-of-each-vertex](https://github.com/Atulkumar9451/leetcode-problems/tree/master/3898-find-the-degree-of-each-vertex) |
+## Matrix
+|  |
+| ------- |
+| [3898-find-the-degree-of-each-vertex](https://github.com/Atulkumar9451/leetcode-problems/tree/master/3898-find-the-degree-of-each-vertex) |
 <!---LeetCode Topics End-->
